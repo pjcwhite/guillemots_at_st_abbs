@@ -1,0 +1,15 @@
+FIELD ,DEFINITIONS
+YEAR,Year data collected.
+DATE,Date of count.
+COVE,See map in paper.
+AREA.ha,Estimated area of cove at mean sea level (ha).
+TIME,Time of count in BST.
+TIDE,Tidal state (see paper).
+COUNT,Count of rafting guillemots.
+BOAT.COUNT,Count of boats in cove at time of count.
+BOAT.PRESENCE,Presence of any boat(s) in cover at time of count.
+UNPOWERED.BOAT.COUNT,Count of unpowered boats in cove at time of count.
+DIVE.BOAT.COUNT,Count of dive boats in cove at time of count.
+FISHING.BOAT.COUNT,Count of fishing boats in cove at time of count.
+POWER.BOAT.COUNT,Count of boats in cove at time of count.
+UNKNOWN.BOAT.COUNT,Count of boats in cove at time of count with unknown/unrecorded type.

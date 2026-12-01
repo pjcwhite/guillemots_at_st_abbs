@@ -1,0 +1,9 @@
+FIELD,DEFINITION
+YEAR,Year data collected.
+DATE,Date of observation.
+PLOT,See map in paper.
+EVENT.CODE,A unique code for a single event (defined in paper).
+TIME,Time of distance observation to nearest minute in BST.
+SCORE,Behaviour score (defined in paper).
+DISTANCE,Estimated distance of boat to foot of cliff/stack (m).
+BOAT.TYPE,Type of boat. These were grouped into four categories (see paper and its supplementary materials).

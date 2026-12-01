@@ -1,0 +1,798 @@
+YEAR,DATE,PLOT,EVENT.CODE,TIME,SCORE,DISTANCE,BOAT.TYPE
+2024,29-May,Foul Carr,NA,11:06,0,NA,NA
+2024,29-May,Foul Carr,NA,11:07,0,NA,NA
+2024,29-May,Foul Carr,NA,11:08,0,NA,NA
+2024,29-May,Foul Carr,NA,11:09,0,NA,NA
+2024,29-May,Foul Carr,NA,11:10,0,NA,NA
+2024,29-May,Foul Carr,NA,11:11,0,NA,NA
+2024,29-May,Foul Carr,NA,11:12,0,NA,NA
+2024,29-May,Foul Carr,NA,11:13,0,NA,NA
+2024,29-May,Foul Carr,NA,11:14,0,NA,NA
+2024,29-May,Foul Carr,NA,11:15,0,NA,NA
+2024,29-May,Foul Carr,1,12:05,0,30.2,fishing boat
+2024,29-May,Foul Carr,1,12:06,0,28.4,fishing boat
+2024,29-May,Foul Carr,1,12:07,0,35.1,fishing boat
+2024,29-May,Foul Carr,1,12:16,0,55.5,fishing boat
+2024,29-May,Foul Carr,1,12:17,0,57.9,fishing boat
+2024,29-May,Foul Carr,1,12:18,0,68.9,fishing boat
+2024,29-May,Foul Carr,2,12:36,0,255,tour boat
+2024,29-May,Foul Carr,2,12:37,0,245,tour boat
+2024,29-May,Foul Carr,2,12:38,0,173,tour boat
+2024,29-May,Foul Carr,2,12:53,0,115,tour boat
+2024,29-May,Foul Carr,2,12:54,1,41,tour boat
+2024,29-May,Foul Carr,2,12:55,1,24,tour boat
+2024,29-May,Foul Carr,2,12:56,0,49,tour boat
+2024,29-May,Foul Carr,2,12:57,0,85,tour boat
+2024,29-May,Foul Carr,3,14:25,0,59,kayak
+2024,29-May,Foul Carr,3,14:26,0,76,kayak
+2024,29-May,Foul Carr,4,14:29,0,67,tour boat
+2024,29-May,Foul Carr,4,14:30,0,45,tour boat
+2024,29-May,Foul Carr,4,14:31,0,70,tour boat
+2024,29-May,Foul Carr,5,14:32,0,58,rib
+2024,29-May,Foul Carr,5,14:33,0,55,rib
+2024,29-May,Foul Carr,5,14:35,1,28,rib
+2024,29-May,Foul Carr,5,14:36,0,67,rib
+2024,29-May,Foul Carr,NA,14:42,0,NA,NA
+2024,29-May,Foul Carr,NA,14:43,0,NA,NA
+2024,29-May,Foul Carr,NA,14:44,0,NA,NA
+2024,29-May,Foul Carr,6,14:54,0,60,rib
+2024,29-May,Foul Carr,NA,14:55,0,NA,NA
+2024,1st-June,Foul Carr,NA,12:55,0,NA,NA
+2024,1st-June,Foul Carr,NA,12:56,0,NA,NA
+2024,1st-June,Foul Carr,NA,12:57,0,NA,NA
+2024,1st-June,Foul Carr,NA,12:58,0,NA,NA
+2024,1st-June,Foul Carr,NA,12:59,0,NA,NA
+2024,1st-June,Foul Carr,7,13:25,0,65,rib
+2024,1st-June,Foul Carr,7,13:26,0,64,rib
+2024,1st-June,Foul Carr,NA,13:27,0,NA,NA
+2024,1st-June,Foul Carr,NA,13:28,0,NA,NA
+2024,1st-June,Foul Carr,8,13:29,0,67,rib
+2024,1st-June,Foul Carr,8,13:30,0,57,rib
+2024,1st-June,Foul Carr,8,13:31,0,62,rib
+2024,1st-June,Foul Carr,NA,13:32,0,NA,NA
+2024,1st-June,Foul Carr,9,14:06,0,65,tour boat
+2024,1st-June,Foul Carr,9,14:07,0,69,tour boat
+2024,1st-June,Foul Carr,NA,14:08,0,NA,NA
+2024,1st-June,Foul Carr,10,14:25,0,67,rib
+2024,1st-June,Foul Carr,10,14:26,0,66,rib
+2024,1st-June,Foul Carr,10,14:27,0,71,rib
+2024,1st-June,Foul Carr,NA,14:28,0,NA,NA
+2024,1st-June,Float Carr,11,15:07,1,30,dive boat
+2024,1st-June,Float Carr,11,15:08,1,36,dive boat
+2024,1st-June,Float Carr,12,15:09,2,27,rib
+2024,1st-June,Float Carr,12,15:10,0,45,rib
+2024,1st-June,Float Carr,12,15:15,0,35,rib
+2024,1st-June,Float Carr,12,15:16,1,27,rib
+2024,1st-June,Float Carr,12,15:17,0,NA,rib
+2024,1st-June,Float Carr,12,15:30,2,21,rib
+2024,1st-June,Float Carr,12,15:31,1,23,rib
+2024,1st-June,Float Carr,12,15:32,1,27,rib
+2024,1st-June,Float Carr,13,15:33,2,23,dive boat
+2024,1st-June,Float Carr,13,15:34,2,25,dive boat
+2024,1st-June,Float Carr,13,15:35,0,NA,dive boat
+2024,1st-June,Float Carr,14,15:44,1,34,rib
+2024,1st-June,Float Carr,14,15:45,1,35,rib
+2024,1st-June,Float Carr,14,15:46,0,NA,rib
+2024,1st-June,Float Carr,14,16:08,1,34,rib
+2024,1st-June,Float Carr,14,16:09,0,NA,rib
+2024,1st-June,Float Carr,14,16:10,0,56,rib
+2024,1st-June,Float Carr,14,16:11,0,106,rib
+2024,1st-June,Float Carr,14,16:12,0,NA,rib
+2024,1st-June,Float Carr,15,16:44,1,21.9,dive boat
+2024,1st-June,Float Carr,15,16:45,0,NA,dive boat
+2024,1st-June,Float Carr,15,16:46,0,NA,dive boat
+2024,2nd-June,Float Carr,15,08:50,0,54,dive boat
+2024,2nd-June,Float Carr,15,08:51,0,57,dive boat
+2024,2nd-June,Float Carr,NA,08:59,0,NA,NA
+2024,2nd-June,Float Carr,16,09:00,0,NA,dive boat
+2024,2nd-June,Float Carr,16,09:01,0,NA,dive boat
+2024,2nd-June,Float Carr,16,09:02,0,NA,dive boat
+2024,2nd-June,Float Carr,17,09:20,0,60,fishing boat
+2024,2nd-June,Float Carr,17,09:21,0,56,fishing boat
+2024,2nd-June,Float Carr,17,09:22,0,35,fishing boat
+2024,2nd-June,Float Carr,17,09:23,0,32,fishing boat
+2024,2nd-June,Float Carr,NA,09:24,0,NA,NA
+2024,2nd-June,Float Carr,NA,09:25,0,NA,NA
+2024,2nd-June,Float Carr,18,09:26,0,53,dive boat
+2024,2nd-June,Float Carr,18,10:09,0,53,dive boat
+2024,2nd-June,Float Carr,18,10:10,0,55,dive boat
+2024,2nd-June,Float Carr,18,10:11,0,51,dive boat
+2024,2nd-June,Float Carr,18,10:12,0,NA,dive boat
+2024,2nd-June,Foul Carr,18,11:29,0,69,dive boat
+2024,2nd-June,Foul Carr,18,11:30,0,60,dive boat
+2024,2nd-June,Foul Carr,18,11:31,0,45,dive boat
+2024,2nd-June,Foul Carr,18,11:32,0,NA,dive boat
+2024,2nd-June,Foul Carr,18,11:33,0,56,dive boat
+2024,2nd-June,Foul Carr,18,11:34,0,60,dive boat
+2024,2nd-June,Foul Carr,18,11:35,0,NA,dive boat
+2024,2nd-June,Foul Carr,19,11:39,0,60,kayak
+2024,2nd-June,Foul Carr,19,11:40,0,63,kayak
+2024,2nd-June,Foul Carr,19,11:41,2,9,kayak
+2024,2nd-June,Foul Carr,19,11:42,3,6.7,kayak
+2024,2nd-June,Foul Carr,19,11:43,0,6.7,kayak
+2024,2nd-June,Foul Carr,19,11:44,2,7.6,kayak
+2024,2nd-June,Foul Carr,19,11:45,3,8.4,kayak
+2024,2nd-June,Foul Carr,19,11:46,3,7.9,kayak
+2024,2nd-June,Foul Carr,19,11:47,3,7.6,kayak
+2024,2nd-June,Foul Carr,19,11:48,1,7.9,kayak
+2024,2nd-June,Foul Carr,19,11:49,1,8.3,kayak
+2024,2nd-June,Foul Carr,19,11:50,1,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:51,1,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:52,1,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:53,1,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:54,0,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:55,0,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:56,0,10.4,kayak
+2024,2nd-June,Foul Carr,19,11:57,0,10.4,kayak
+2024,2nd-June,Foul Carr,20,11:58,0,56.7,dive boat
+2024,2nd-June,Foul Carr,21,11:59,1,7.3,kayak
+2024,2nd-June,Foul Carr,21,12:00,0,9.9,kayak
+2024,2nd-June,Foul Carr,22,12:01,0,62,kayak
+2024,2nd-June,Foul Carr,22,12:02,0,66,kayak
+2024,2nd-June,Foul Carr,22,12:03,0,66,kayak
+2024,2nd-June,Foul Carr,22,12:04,0,65,kayak
+2024,2nd-June,Foul Carr,22,12:05,0,NA,kayak
+2024,2nd-June,Foul Carr,22,12:06,0,NA,kayak
+2024,2nd-June,Foul Carr,23,12:07,0,67,dive boat
+2024,2nd-June,Foul Carr,23,12:08,0,64,dive boat
+2024,2nd-June,Foul Carr,23,12:09,0,65,dive boat
+2024,2nd-June,Foul Carr,23,12:10,0,58,dive boat
+2024,2nd-June,Foul Carr,23,12:11,0,60,dive boat
+2024,2nd-June,Foul Carr,23,12:12,0,58,dive boat
+2024,2nd-June,Foul Carr,23,12:13,0,64,dive boat
+2024,2nd-June,Foul Carr,23,12:14,0,63,dive boat
+2024,2nd-June,Foul Carr,23,12:15,0,56,dive boat
+2024,2nd-June,Foul Carr,23,12:16,0,60,dive boat
+2024,2nd-June,Foul Carr,23,12:17,0,64,dive boat
+2024,2nd-June,Foul Carr,23,12:18,0,64,dive boat
+2024,2nd-June,Foul Carr,23,12:19,0,NA,dive boat
+2024,2nd-June,Foul Carr,23,12:20,0,NA,dive boat
+2024,2nd-June,Foul Carr,23,12:21,0,NA,dive boat
+2024,2nd-June,Foul Carr,24,12:22,0,65,speed boat
+2024,2nd-June,Foul Carr,25,12:23,0,63,dive boat
+2024,2nd-June,Foul Carr,25,12:25,0,56,dive boat
+2024,2nd-June,Foul Carr,25,12:26,1,23,dive boat
+2024,2nd-June,Foul Carr,25,12:27,2,21,dive boat
+2024,2nd-June,Foul Carr,25,12:28,2,21,dive boat
+2024,2nd-June,Foul Carr,25,12:29,2,21,dive boat
+2024,2nd-June,Foul Carr,25,12:30,1,30,dive boat
+2024,2nd-June,Foul Carr,25,12:31,1,48,dive boat
+2024,2nd-June,Foul Carr,25,12:32,0,60,dive boat
+2024,2nd-June,Foul Carr,26,12:41,0,72,rib
+2024,2nd-June,Foul Carr,26,12:42,0,64,rib
+2024,2nd-June,Foul Carr,26,12:43,0,NA,rib
+2024,2nd-June,Foul Carr,26,13:23,0,65,rib
+2024,2nd-June,Foul Carr,26,13:24,0,65,rib
+2024,2nd-June,Foul Carr,26,13:25,1,27,rib
+2024,2nd-June,Foul Carr,26,13:26,1,27,rib
+2024,2nd-June,Foul Carr,26,13:27,0,NA,rib
+2024,2nd-June,Foul Carr,27,13:33,0,24,kayak
+2024,2nd-June,Foul Carr,27,13:34,0,20,kayak
+2024,2nd-June,Foul Carr,27,13:35,0,19,kayak
+2024,2nd-June,Foul Carr,27,13:36,0,21,kayak
+2024,2nd-June,Foul Carr,27,13:37,0,58,kayak
+2024,2nd-June,Float Carr,28,14:07,0,55,dive boat
+2024,2nd-June,Float Carr,28,14:08,1,45,dive boat
+2024,2nd-June,Float Carr,28,14:09,1,33,dive boat
+2024,2nd-June,Float Carr,28,14:15,1,26,dive boat
+2024,2nd-June,Float Carr,28,14:16,2,18,dive boat
+2024,2nd-June,Float Carr,28,14:17,1,22,dive boat
+2024,2nd-June,Float Carr,28,14:18,1,22,dive boat
+2024,2nd-June,Float Carr,28,14:19,1,24,dive boat
+2024,2nd-June,Float Carr,28,14:25,1,23,dive boat
+2024,2nd-June,Float Carr,29,14:26,3,15,rib
+2024,2nd-June,Float Carr,30,14:27,1,24,dive boat
+2024,2nd-June,Float Carr,30,14:28,1,24,dive boat
+2024,2nd-June,Float Carr,30,14:29,1,24,dive boat
+2024,2nd-June,Float Carr,31,14:30,2,16,rib
+2024,2nd-June,Float Carr,30,14:34,2,21,dive boat
+2024,2nd-June,Float Carr,30,14:35,2,21,dive boat
+2024,2nd-June,Float Carr,30,14:36,2,21,dive boat
+2024,2nd-June,Float Carr,32,15:28,0,36.8,rib
+2024,2nd-June,Float Carr,32,15:29,2,21,rib
+2024,2nd-June,Float Carr,32,15:30,1,25,rib
+2024,2nd-June,Float Carr,32,15:31,1,27,rib
+2024,2nd-June,Float Carr,32,15:32,2,21,rib
+2024,2nd-June,Float Carr,32,15:33,2,17,rib
+2024,2nd-June,Float Carr,NA,15:34,0,NA,NA
+2024,10th-June,Foul Carr,NA,11:27,0,NA,NA
+2024,10th-June,Foul Carr,NA,11:28,0,NA,NA
+2024,10th-June,Foul Carr,NA,11:29,0,NA,NA
+2024,10th-June,Foul Carr,NA,11:30,0,NA,NA
+2024,10th-June,Foul Carr,NA,12:30,0,NA,NA
+2024,10th-June,Foul Carr,NA,12:31,0,NA,NA
+2024,10th-June,Foul Carr,NA,12:32,0,NA,NA
+2024,10th-June,Foul Carr,NA,13:01,0,NA,NA
+2024,10th-June,Foul Carr,NA,13:02,0,NA,NA
+2024,10th-June,Foul Carr,NA,13:03,0,NA,NA
+2024,10th-June,Foul Carr,NA,13:45,0,NA,NA
+2024,10th-June,Foul Carr,NA,13:46,0,NA,NA
+2024,10th-June,Foul Carr,NA,13:47,0,NA,NA
+2024,15th-June,Foul Carr,NA,11:40,0,NA,NA
+2024,15th-June,Foul Carr,NA,11:41,0,NA,NA
+2024,15th-June,Foul Carr,NA,11:42,0,NA,NA
+2024,15th-June,Foul Carr,NA,11:43,0,NA,NA
+2024,15th-June,Foul Carr,NA,11:44,0,NA,NA
+2024,15th-June,Foul Carr,NA,11:45,0,NA,NA
+2024,15th-June,Foul Carr,33,11:51,0,63,dive boat
+2024,15th-June,Foul Carr,33,11:52,0,56.7,dive boat
+2024,15th-June,Foul Carr,33,11:53,0,59,dive boat
+2024,15th-June,Foul Carr,33,12:08,0,60,dive boat
+2024,15th-June,Foul Carr,33,12:09,0,56.7,dive boat
+2024,15th-June,Foul Carr,34,12:15,0,60,dingy
+2024,15th-June,Foul Carr,34,12:28,1,67,dingy
+2024,15th-June,Foul Carr,34,12:29,1,65,dingy
+2024,15th-June,Foul Carr,34,12:30,1,61.4,dingy
+2024,15th-June,Foul Carr,34,12:31,2,59,dingy
+2024,15th-June,Foul Carr,34,12:32,2,50,dingy
+2024,15th-June,Foul Carr,34,12:38,0,96,dingy
+2024,15th-June,Float Carr,35,12:50,0,31,dive boat
+2024,15th-June,Float Carr,35,12:51,1,30.2,dive boat
+2024,15th-June,Float Carr,35,12:52,0,56,dive boat
+2024,15th-June,Float Carr,35,12:53,0,31,dive boat
+2024,15th-June,Float Carr,35,12:54,0,49,dive boat
+2024,15th-June,Float Carr,35,12:55,0,55,dive boat
+2024,15th-June,Float Carr,35,13:01,1,41,dive boat
+2024,15th-June,Float Carr,35,13:02,2,31,dive boat
+2024,15th-June,Float Carr,35,13:09,2,56.4,dive boat
+2024,15th-June,Float Carr,35,13:10,2,22.6,dive boat
+2024,15th-June,Float Carr,35,13:11,2,12.4,dive boat
+2024,15th-June,Float Carr,35,13:12,1,17,dive boat
+2024,15th-June,Float Carr,35,13:13,3,16,dive boat
+2024,15th-June,Float Carr,35,13:14,3,13.3,dive boat
+2024,15th-June,Float Carr,35,13:15,2,21,dive boat
+2024,15th-June,Float Carr,35,13:16,1,33,dive boat
+2024,15th-June,Float Carr,35,13:17,1,30,dive boat
+2024,15th-June,Float Carr,35,13:18,2,18,dive boat
+2024,15th-June,Float Carr,35,13:19,3,15,dive boat
+2024,15th-June,Float Carr,35,13:20,3,13,dive boat
+2024,15th-June,Float Carr,35,13:21,3,22,dive boat
+2024,15th-June,Float Carr,35,13:22,2,30,dive boat
+2024,15th-June,Float Carr,35,13:23,1,37.1,dive boat
+2024,15th-June,Float Carr,35,13:24,1,37,dive boat
+2024,15th-June,Float Carr,35,13:25,1,44,dive boat
+2024,15th-June,Float Carr,36,13:26,1,56,rib
+2024,15th-June,Float Carr,37,13:27,4,15,dive boat
+2024,15th-June,Float Carr,37,13:28,3,15,dive boat
+2024,15th-June,Float Carr,37,13:29,2,27.2,dive boat
+2024,15th-June,Float Carr,36,13:34,2,25.6,rib
+2024,15th-June,Float Carr,36,13:35,3,20,rib
+2024,15th-June,Float Carr,36,13:36,3,15,rib
+2024,15th-June,Float Carr,36,13:37,3,21.6,rib
+2024,15th-June,Float Carr,36,13:38,3,25,rib
+2024,15th-June,Float Carr,36,13:39,3,22,rib
+2024,15th-June,Float Carr,36,13:40,4,14,rib
+2024,15th-June,Float Carr,36,13:41,3,16,rib
+2024,15th-June,Float Carr,38,13:55,0,62,dive boat
+2024,15th-June,Float Carr,38,13:56,0,31,dive boat
+2024,15th-June,Float Carr,38,14:03,1,27,dive boat
+2024,15th-June,Float Carr,38,14:04,2,25.5,dive boat
+2024,15th-June,Float Carr,38,14:05,2,23,dive boat
+2024,15th-June,Float Carr,38,14:06,2,36.5,dive boat
+2024,15th-June,Float Carr,38,14:07,2,31.6,dive boat
+2024,15th-June,Float Carr,38,14:28,2,23.7,dive boat
+2024,15th-June,Float Carr,38,14:29,3,18.4,dive boat
+2024,15th-June,Float Carr,38,14:30,3,13.9,dive boat
+2024,15th-June,Float Carr,38,14:31,3,26,dive boat
+2024,15th-June,Float Carr,38,14:32,1,36,dive boat
+2024,15th-June,Float Carr,39,14:38,2,22.1,rib
+2024,15th-June,Float Carr,39,14:39,2,26.2,rib
+2024,15th-June,Float Carr,39,14:40,3,24.4,rib
+2024,15th-June,Float Carr,39,14:41,3,20,rib
+2024,15th-June,Float Carr,39,14:42,3,15,rib
+2024,15th-June,Float Carr,39,14:43,2,19,rib
+2024,15th-June,Float Carr,39,14:44,2,20,rib
+2024,15th-June,Float Carr,39,14:45,2,22,rib
+2024,15th-June,Float Carr,39,14:46,1,35,rib
+2024,15th-June,Float Carr,39,14:47,1,60,rib
+2024,19th-June,Foul Carr,40,11:57,1,57,fishing boat
+2024,19th-June,Foul Carr,40,11:58,1,87,fishing boat
+2024,19th-June,Float Carr,41,12:46,2,20,rib
+2024,19th-June,Float Carr,41,12:47,2,22,rib
+2024,19th-June,Float Carr,41,12:48,1,54,rib
+2024,19th-June,Float Carr,41,12:49,1,79,rib
+2024,19th-June,Float Carr,NA,12:50,0,NA,NA
+2024,19th-June,Float Carr,42,12:53,1,65,rib
+2024,19th-June,Float Carr,42,12:54,1,87,rib
+2024,19th-June,Float Carr,43,14:02,2,30,fishing boat
+2024,19th-June,Float Carr,43,14:03,3,14,fishing boat
+2024,19th-June,Float Carr,43,14:04,2,46,fishing boat
+2024,22nd-June,Float Carr,NA,12:17,0,NA,NA
+2024,22nd-June,Float Carr,NA,12:18,0,NA,NA
+2024,22nd-June,Float Carr,NA,12:19,0,NA,NA
+2024,22nd-June,Float Carr,NA,12:20,0,NA,NA
+2024,22nd-June,Float Carr,44,12:21,1,84.8,dive boat
+2024,22nd-June,Float Carr,44,12:22,1,66.9,dive boat
+2024,22nd-June,Float Carr,44,12:23,2,31.5,dive boat
+2024,22nd-June,Float Carr,44,12:24,2,56.5,dive boat
+2024,22nd-June,Float Carr,44,12:25,1,30.8,dive boat
+2024,22nd-June,Float Carr,44,12:26,2,21.2,dive boat
+2024,22nd-June,Float Carr,45,12:27,2,23.8,speed boat
+2024,22nd-June,Float Carr,45,12:28,2,22.8,speed boat
+2024,22nd-June,Float Carr,45,12:29,3,14,speed boat
+2024,22nd-June,Float Carr,45,12:30,2,13.5,speed boat
+2024,22nd-June,Float Carr,45,12:31,1,12.5,speed boat
+2024,22nd-June,Float Carr,45,12:32,1,13.2,speed boat
+2024,22nd-June,Float Carr,45,12:33,1,13.1,speed boat
+2024,22nd-June,Float Carr,45,12:34,0,17.2,speed boat
+2024,22nd-June,Float Carr,46,13:26,2,18.5,rib
+2024,22nd-June,Float Carr,46,13:27,2,16.4,rib
+2024,22nd-June,Float Carr,46,13:28,2,12,rib
+2024,22nd-June,Float Carr,46,13:29,2,17.9,rib
+2024,22nd-June,Float Carr,46,13:34,1,18,rib
+2024,22nd-June,Float Carr,46,13:35,2,15,rib
+2024,22nd-June,Float Carr,46,13:36,2,25,rib
+2024,22nd-June,Float Carr,47,13:48,1,53,dive boat
+2024,22nd-June,Float Carr,47,13:49,1,60,dive boat
+2024,22nd-June,Float Carr,47,13:50,1,73,dive boat
+2024,22nd-June,Float Carr,48,14:29,1,44.2,rib
+2024,22nd-June,Float Carr,48,14:30,1,30.8,rib
+2024,22nd-June,Float Carr,48,14:55,0,55,rib
+2024,22nd-June,Float Carr,48,14:56,1,45,rib
+2024,22nd-June,Float Carr,48,14:57,0,59,rib
+2024,22nd-June,Float Carr,49,15:35,1,30,dive boat
+2024,22nd-June,Float Carr,49,15:36,2,26,dive boat
+2024,22nd-June,Float Carr,49,15:37,2,18.3,dive boat
+2024,22nd-June,Float Carr,49,15:38,3,20.1,dive boat
+2024,22nd-June,Float Carr,49,15:39,2,53.2,dive boat
+2024,22nd-June,Float Carr,49,15:40,0,71.9,dive boat
+2024,23rd-June,Float Carr,49,11:43,0,25.8,dive boat
+2024,23rd-June,Float Carr,49,11:44,1,19.5,dive boat
+2024,23rd-June,Float Carr,49,11:45,0,20.4,dive boat
+2024,23rd-June,Float Carr,49,11:46,0,28.9,dive boat
+2024,23rd-June,Float Carr,50,11:52,0,13,canoe
+2024,23rd-June,Float Carr,50,11:53,1,16,canoe
+2024,23rd-June,Float Carr,50,11:54,2,13.8,canoe
+2024,23rd-June,Float Carr,50,11:55,1,24,canoe
+2024,23rd-June,Float Carr,51,11:59,0,13.8,dive boat
+2024,23rd-June,Float Carr,51,12:00,0,10.4,dive boat
+2024,23rd-June,Float Carr,51,12:01,0,11.3,dive boat
+2024,23rd-June,Float Carr,51,12:02,0,12.6,dive boat
+2024,23rd-June,Float Carr,51,12:03,0,12.2,dive boat
+2024,23rd-June,Float Carr,51,12:04,0,13.6,dive boat
+2024,23rd-June,Float Carr,51,12:05,0,10.3,dive boat
+2024,23rd-June,Float Carr,51,12:06,0,12.3,dive boat
+2024,23rd-June,Float Carr,51,12:07,0,11.4,dive boat
+2024,23rd-June,Float Carr,51,12:08,0,13.8,dive boat
+2024,23rd-June,Float Carr,52,12:09,1,22.3,dive boat
+2024,23rd-June,Float Carr,52,12:10,2,16.4,dive boat
+2024,23rd-June,Float Carr,52,12:11,2,24.5,dive boat
+2024,23rd-June,Float Carr,52,12:12,1,24.3,dive boat
+2024,23rd-June,Float Carr,52,12:13,1,24.8,dive boat
+2024,23rd-June,Float Carr,52,12:14,2,24.9,dive boat
+2024,23rd-June,Float Carr,52,12:15,1,39.4,dive boat
+2024,23rd-June,Float Carr,52,12:16,0,50.2,dive boat
+2024,23rd-June,Float Carr,52,12:17,0,57.9,dive boat
+2024,23rd-June,Float Carr,52,12:49,1,21.6,dive boat
+2024,23rd-June,Float Carr,52,12:50,1,21.9,dive boat
+2024,23rd-June,Float Carr,52,12:51,1,22.3,dive boat
+2024,23rd-June,Float Carr,52,12:52,1,22.1,dive boat
+2024,23rd-June,Float Carr,52,12:53,1,24.7,dive boat
+2024,23rd-June,Float Carr,52,12:54,0,22.6,dive boat
+2024,23rd-June,Float Carr,52,12:55,1,22,dive boat
+2024,23rd-June,Float Carr,52,12:56,1,20.6,dive boat
+2024,23rd-June,Float Carr,52,12:57,1,20.8,dive boat
+2024,23rd-June,Float Carr,52,12:58,1,24,dive boat
+2024,23rd-June,Float Carr,52,12:59,1,22.3,dive boat
+2024,23rd-June,Float Carr,52,13:00,1,24.6,dive boat
+2024,23rd-June,Float Carr,53,13:11,1,23.9,rib
+2024,23rd-June,Float Carr,53,13:12,2,22.5,rib
+2024,23rd-June,Float Carr,53,13:13,3,19.3,rib
+2024,23rd-June,Float Carr,53,13:14,2,21.9,rib
+2024,23rd-June,Float Carr,54,13:15,0,23,canoe
+2024,23rd-June,Float Carr,54,13:16,1,25,canoe
+2024,23rd-June,Float Carr,54,13:17,1,33,canoe
+2024,23rd-June,Float Carr,54,13:18,2,34,canoe
+2024,23rd-June,Float Carr,54,13:19,2,35,canoe
+2024,23rd-June,Float Carr,54,13:20,3,13,canoe
+2024,23rd-June,Float Carr,54,13:21,3,10,canoe
+2024,23rd-June,Float Carr,54,13:22,2,15,canoe
+2024,23rd-June,Float Carr,54,13:23,2,21,canoe
+2024,23rd-June,Float Carr,54,13:24,2,15,canoe
+2024,23rd-June,Float Carr,54,13:25,2,13.4,canoe
+2024,23rd-June,Float Carr,54,13:26,1,32,canoe
+2024,23rd-June,Float Carr,54,13:27,1,45,canoe
+2024,23rd-June,Float Carr,54,13:28,0,50.4,canoe
+2024,23rd-June,Float Carr,54,13:29,0,52.9,canoe
+2024,23rd-June,Float Carr,55,13:30,2,14.8,rib
+2024,23rd-June,Float Carr,55,13:31,2,10.2,rib
+2024,23rd-June,Float Carr,55,13:32,2,13.2,rib
+2024,23rd-June,Float Carr,55,13:33,2,16.7,rib
+2024,23rd-June,Float Carr,55,13:34,1,15.9,rib
+2024,23rd-June,Float Carr,55,13:35,1,14.2,rib
+2024,23rd-June,Float Carr,55,13:36,2,10.2,rib
+2024,23rd-June,Float Carr,55,13:37,1,13.9,rib
+2024,23rd-June,Float Carr,56,14:22,0,60,dive boat
+2024,23rd-June,Float Carr,56,14:23,0,74,dive boat
+2024,23rd-June,Float Carr,56,14:24,0,80,dive boat
+2024,23rd-June,Float Carr,57,14:32,1,22.8,rib
+2024,23rd-June,Float Carr,57,14:33,2,20.2,rib
+2024,23rd-June,Float Carr,57,14:34,2,22.3,rib
+2024,23rd-June,Float Carr,57,14:35,2,19,rib
+2024,23rd-June,Float Carr,57,14:36,1,23.1,rib
+2024,23rd-June,Float Carr,57,14:37,1,21,rib
+2024,23rd-June,Float Carr,57,14:38,0,39.5,rib
+2024,23rd-June,Float Carr,57,14:44,0,44,rib
+2024,23rd-June,Float Carr,57,14:45,1,32,rib
+2024,30th-June,Foul Carr,NA,11:30,0,NA,NA
+2024,30th-June,Foul Carr,NA,11:31,0,NA,NA
+2024,30th-June,Foul Carr,NA,11:32,0,NA,NA
+2024,30th-June,Foul Carr,NA,11:33,0,NA,NA
+2024,30th-June,Foul Carr,NA,11:34,0,NA,NA
+2024,30th-June,Foul Carr,NA,11:35,0,NA,NA
+2024,30th-June,Foul Carr,58,11:43,0,57.7,rib
+2024,30th-June,Foul Carr,58,11:44,0,50.4,rib
+2024,30th-June,Foul Carr,58,11:45,0,58.8,rib
+2024,30th-June,Foul Carr,58,11:46,0,NA,rib
+2024,30th-June,Foul Carr,59,11:54,0,37.1,speed boat
+2024,30th-June,Foul Carr,59,11:55,0,49.2,speed boat
+2024,30th-June,Foul Carr,59,11:56,0,58.9,speed boat
+2024,30th-June,Float Carr,60,12:30,0,50,rib
+2024,30th-June,Float Carr,60,12:31,0,29,rib
+2024,30th-June,Float Carr,60,12:32,1,13,rib
+2024,30th-June,Float Carr,60,12:33,2,12,rib
+2024,30th-June,Float Carr,60,12:34,2,15,rib
+2024,30th-June,Float Carr,60,12:35,2,23,rib
+2024,30th-June,Float Carr,60,12:36,0,29,rib
+2024,30th-June,Float Carr,60,12:37,0,37,rib
+2024,30th-June,Float Carr,61,12:45,0,40.2,dive boat
+2024,30th-June,Float Carr,61,12:55,1,20.9,dive boat
+2024,30th-June,Float Carr,61,12:56,0,41.7,dive boat
+2024,30th-June,Float Carr,62,13:09,1,25,dive boat
+2024,30th-June,Float Carr,62,13:10,1,18,dive boat
+2024,30th-June,Float Carr,62,13:11,1,14.5,dive boat
+2024,30th-June,Float Carr,62,13:12,2,13.7,dive boat
+2024,30th-June,Float Carr,62,13:13,1,14.3,dive boat
+2024,30th-June,Float Carr,62,13:14,1,15.8,dive boat
+2024,30th-June,Float Carr,62,13:15,0,14.9,dive boat
+2024,30th-June,Float Carr,62,13:16,0,13.3,dive boat
+2024,30th-June,Float Carr,62,13:17,1,16.5,dive boat
+2024,30th-June,Float Carr,62,13:18,1,15.3,dive boat
+2024,30th-June,Float Carr,62,13:19,0,30.4,dive boat
+2024,30th-June,Float Carr,62,13:20,0,43.6,dive boat
+2024,30th-June,Float Carr,62,13:21,0,45.9,dive boat
+2024,30th-June,Float Carr,62,13:22,0,44.1,dive boat
+2024,30th-June,Float Carr,62,13:23,0,45.2,dive boat
+2024,30th-June,Float Carr,63,13:34,1,30,dive boat
+2024,30th-June,Float Carr,63,13:35,1,25,dive boat
+2024,30th-June,Float Carr,64,13:36,0,33.2,dive boat
+2024,30th-June,Float Carr,64,13:37,1,30.5,dive boat
+2024,30th-June,Float Carr,64,13:38,1,25.5,dive boat
+2024,30th-June,Float Carr,64,13:39,1,21.5,dive boat
+2024,30th-June,Float Carr,64,13:40,2,21.9,dive boat
+2024,30th-June,Float Carr,65,13:41,2,22.1,rib
+2024,30th-June,Float Carr,65,13:42,2,18.9,rib
+2024,30th-June,Float Carr,65,13:43,2,16,rib
+2024,30th-June,Float Carr,65,13:44,1,18.9,rib
+2024,30th-June,Float Carr,65,13:45,2,15.3,rib
+2024,30th-June,Float Carr,65,13:46,1,29.8,rib
+2024,30th-June,Float Carr,66,13:50,0,32.9,dive boat
+2024,30th-June,Float Carr,66,13:51,0,46.3,dive boat
+2024,30th-June,Float Carr,66,13:54,1,29.8,dive boat
+2024,30th-June,Float Carr,66,13:55,1,25.9,dive boat
+2024,30th-June,Float Carr,66,13:56,1,24.4,dive boat
+2024,30th-June,Float Carr,67,14:44,1,25.2,dive boat
+2024,30th-June,Float Carr,67,14:45,2,23.4,dive boat
+2024,30th-June,Float Carr,67,14:46,1,26.7,dive boat
+2024,30th-June,Float Carr,67,14:47,1,28.2,dive boat
+2024,30th-June,Float Carr,67,14:48,1,24.3,dive boat
+2024,30th-June,Float Carr,68,14:49,2,23.1,rib
+2024,30th-June,Float Carr,68,14:50,2,17.2,rib
+2024,30th-June,Float Carr,68,14:51,2,16.7,rib
+2024,30th-June,Float Carr,68,14:52,2,16.9,rib
+2024,30th-June,Float Carr,68,14:53,1,18.3,rib
+2024,30th-June,Float Carr,68,14:54,1,18.3,rib
+2024,30th-June,Float Carr,68,14:55,2,15.7,rib
+2024,30th-June,Float Carr,68,14:56,1,27.3,rib
+2024,6th-July,Float Carr,NA,11:36,0,NA,NA
+2024,6th-July,Float Carr,NA,11:37,0,NA,NA
+2024,6th-July,Float Carr,NA,11:38,0,NA,NA
+2024,6th-July,Float Carr,NA,11:39,0,NA,NA
+2024,6th-July,Float Carr,NA,11:40,0,NA,NA
+2024,6th-July,Float Carr,69,11:46,0,38,dive boat
+2024,6th-July,Float Carr,69,11:47,0,35,dive boat
+2024,6th-July,Float Carr,69,11:48,0,36,dive boat
+2024,6th-July,Float Carr,69,11:49,0,42,dive boat
+2024,6th-July,Float Carr,69,11:50,0,28,dive boat
+2024,6th-July,Float Carr,69,11:51,0,30,dive boat
+2024,6th-July,Float Carr,69,11:58,0,24,dive boat
+2024,6th-July,Float Carr,69,11:59,1,17,dive boat
+2024,6th-July,Float Carr,69,12:00,1,17,dive boat
+2024,6th-July,Float Carr,69,12:01,1,14.3,dive boat
+2024,6th-July,Float Carr,69,12:02,0,45,dive boat
+2024,7th-July,Float Carr,70,11:06,1,20,dingy
+2024,7th-July,Float Carr,70,11:07,1,22,dingy
+2024,7th-July,Float Carr,70,11:08,1,22,dingy
+2024,7th-July,Float Carr,70,11:09,1,22,dingy
+2024,7th-July,Float Carr,70,11:10,0,31,dingy
+2024,7th-July,Float Carr,70,11:11,0,37,dingy
+2024,7th-July,Float Carr,70,11:12,2,38,dingy
+2024,7th-July,Float Carr,70,11:13,2,39,dingy
+2024,7th-July,Float Carr,70,11:14,0,43,dingy
+2024,7th-July,Float Carr,71,11:15,2,22,kayak
+2024,7th-July,Float Carr,71,11:16,2,26,kayak
+2024,7th-July,Float Carr,71,11:17,2,22,kayak
+2024,7th-July,Float Carr,71,11:18,2,17,kayak
+2024,7th-July,Float Carr,71,11:19,3,19,kayak
+2024,7th-July,Float Carr,71,11:20,2,18,kayak
+2024,7th-July,Float Carr,72,11:21,1,25,dingy
+2024,7th-July,Float Carr,72,11:22,1,23,dingy
+2024,7th-July,Float Carr,72,11:23,1,20,dingy
+2024,7th-July,Float Carr,72,11:24,2,14,dingy
+2024,7th-July,Float Carr,72,11:25,1,19,dingy
+2024,7th-July,Float Carr,72,11:26,2,16,dingy
+2024,7th-July,Float Carr,72,11:27,1,20,dingy
+2024,7th-July,Float Carr,72,11:28,0,30,dingy
+2024,7th-July,Float Carr,72,11:29,0,37,dingy
+2024,7th-July,Float Carr,72,11:30,0,50,dingy
+2024,7th-July,Float Carr,73,11:42,1,26,dive boat
+2024,7th-July,Float Carr,73,11:43,1,23,dive boat
+2024,7th-July,Float Carr,73,11:44,1,23,dive boat
+2024,7th-July,Float Carr,73,11:45,0,25,dive boat
+2024,7th-July,Float Carr,73,11:46,1,22,dive boat
+2024,7th-July,Float Carr,73,11:47,1,24,dive boat
+2024,7th-July,Float Carr,73,11:48,1,22,dive boat
+2024,7th-July,Float Carr,73,11:49,1,36,dive boat
+2024,7th-July,Float Carr,73,11:50,1,39,dive boat
+2024,7th-July,Float Carr,73,11:51,0,39,dive boat
+2024,7th-July,Float Carr,73,11:52,0,39,dive boat
+2024,7th-July,Float Carr,73,11:53,0,35,dive boat
+2024,7th-July,Float Carr,73,11:54,0,35,dive boat
+2024,7th-July,Float Carr,73,11:55,0,34,dive boat
+2024,7th-July,Float Carr,73,11:56,0,35,dive boat
+2024,7th-July,Float Carr,73,11:57,1,37,dive boat
+2024,7th-July,Float Carr,73,11:58,1,27,dive boat
+2024,7th-July,Float Carr,73,11:59,2,24,dive boat
+2024,7th-July,Float Carr,73,12:00,2,25,dive boat
+2024,7th-July,Float Carr,73,12:01,2,23,dive boat
+2024,7th-July,Float Carr,73,12:02,1,37,dive boat
+2024,7th-July,Float Carr,74,12:11,0,30,dive boat
+2024,7th-July,Float Carr,74,12:12,1,37,dive boat
+2024,7th-July,Float Carr,74,12:13,0,47,dive boat
+2024,7th-July,Float Carr,75,12:14,0,35,dingy
+2024,7th-July,Float Carr,75,12:15,1,34,dingy
+2024,7th-July,Float Carr,75,12:16,1,29,dingy
+2024,7th-July,Float Carr,75,12:17,1,27,dingy
+2024,7th-July,Float Carr,76,12:18,1,42,speed boat
+2024,7th-July,Float Carr,77,12:19,1,27,speed boat
+2024,7th-July,Float Carr,76,12:20,1,65,speed boat
+2024,7th-July,Float Carr,77,12:21,1,58,speed boat
+2024,7th-July,Float Carr,78,12:22,0,37,dingy
+2024,7th-July,Float Carr,78,12:23,0,59,dingy
+2024,7th-July,Float Carr,78,12:24,0,85,dingy
+2024,7th-July,Float Carr,78,12:25,0,104,dingy
+2024,7th-July,Float Carr,79,12:26,1,38,dive boat
+2024,7th-July,Float Carr,79,12:27,2,22,dive boat
+2024,7th-July,Float Carr,79,12:28,2,27,dive boat
+2024,7th-July,Float Carr,79,13:00,1,29,dive boat
+2024,7th-July,Float Carr,79,13:01,1,26,dive boat
+2024,7th-July,Float Carr,79,13:02,1,25,dive boat
+2024,7th-July,Float Carr,79,13:03,0,30,dive boat
+2024,7th-July,Float Carr,79,13:04,0,32,dive boat
+2024,7th-July,Float Carr,79,13:05,0,39,dive boat
+2024,7th-July,Float Carr,79,13:06,0,40,dive boat
+2024,7th-July,Float Carr,79,13:07,0,41,dive boat
+2024,7th-July,Float Carr,79,13:08,0,41,dive boat
+2024,7th-July,Float Carr,80,13:14,1,35,rib
+2024,7th-July,Float Carr,80,13:15,0,49,rib
+2024,7th-July,Float Carr,80,13:16,0,54,rib
+2024,7th-July,Float Carr,81,13:17,0,34,dive boat
+2024,7th-July,Float Carr,81,13:18,1,29,dive boat
+2024,7th-July,Float Carr,81,13:19,1,29,dive boat
+2024,7th-July,Float Carr,81,13:20,1,41,dive boat
+2024,7th-July,Float Carr,82,13:21,0,63,rib
+2024,7th-July,Float Carr,82,13:22,0,33,rib
+2024,7th-July,Float Carr,82,13:23,0,49,rib
+2024,20th-July,Float Carr,83,11:46,0,25,rib
+2024,20th-July,Float Carr,83,11:47,0,21.5,rib
+2024,20th-July,Float Carr,83,11:48,0,39,rib
+2024,20th-July,Float Carr,83,11:53,0,42,rib
+2024,20th-July,Float Carr,83,11:54,0,49,rib
+2024,20th-July,Float Carr,83,11:55,0,60,rib
+2024,20th-July,Float Carr,84,12:29,0,45,fishing boat
+2024,20th-July,Float Carr,84,12:30,0,40,fishing boat
+2024,20th-July,Float Carr,84,12:31,0,60,fishing boat
+2024,20th-July,Float Carr,85,13:02,0,29,rib
+2024,20th-July,Float Carr,85,13:03,1,22,rib
+2024,20th-July,Float Carr,85,13:04,2,20,rib
+2024,20th-July,Float Carr,85,13:05,1,34,rib
+2024,20th-July,Float Carr,85,13:06,0,52,rib
+2024,20th-July,Float Carr,86,13:19,0,23,tour boat
+2024,20th-July,Float Carr,86,13:20,0,20,tour boat
+2024,20th-July,Float Carr,87,13:21,0,17,tour boat
+2024,20th-July,Float Carr,87,13:22,0,16,tour boat
+2024,20th-July,Float Carr,88,13:23,0,17,tour boat
+2024,20th-July,Float Carr,88,13:24,0,18,tour boat
+2024,20th-July,Float Carr,89,13:26,0,21.6,rib
+2024,20th-July,Float Carr,90,13:27,1,19,kayak
+2024,20th-July,Float Carr,91,13:28,1,19,rib
+2024,20th-July,Float Carr,91,13:29,1,17,rib
+2024,20th-July,Float Carr,91,13:30,0,40,rib
+2024,20th-July,Float Carr,NA,13:31,0,NA,NA
+2024,20th-July,Float Carr,NA,13:32,0,NA,NA
+2025,08-Jun,Float Carr,93,13:03:39,0,12.2,Kayak
+2025,08-Jun,Float Carr,93,13:03:55,1,9.1,Kayak
+2025,08-Jun,Float Carr,93,13:04:04,3,6.1,Kayak
+2025,08-Jun,Float Carr,94,13:05:23,2,4.6,Kayak
+2025,08-Jun,Float Carr,94,13:05:33,2,3,Kayak
+2025,08-Jun,Float Carr,94,13:05:39,3,4.6,Kayak
+2025,08-Jun,Float Carr,94,13:05:54,2,7.6,Kayak
+2025,08-Jun,Float Carr,94,13:06:09,1,15.2,Kayak
+2025,08-Jun,Float Carr,94,13:06:24,0,22.9,Kayak
+2025,08-Jun,Float Carr,95,13:28:45,1,3,Kayak
+2025,08-Jun,Float Carr,95,13:28:55,3,1.5,Kayak
+2025,08-Jun,Float Carr,95,13:29:10,2,4.6,Kayak
+2025,08-Jun,Float Carr,96,13:43:14,0,22.9,Kayak
+2025,08-Jun,Float Carr,96,13:43:30,0,12.2,Kayak
+2025,08-Jun,Float Carr,96,13:43:44,1,7.6,Kayak
+2025,08-Jun,Float Carr,96,13:44:00,2,3,Kayak
+2025,08-Jun,Float Carr,96,13:44:15,3,1.5,Kayak
+2025,08-Jun,Float Carr,96,13:44:35,3,1.5,Kayak
+2025,08-Jun,Float Carr,96,13:44:55,3,0.6,Kayak
+2025,08-Jun,Float Carr,96,13:45:15,2,0.6,Kayak
+2025,08-Jun,Float Carr,96,13:45:35,3,0.3,Kayak
+2025,08-Jun,Float Carr,96,13:45:50,2,0.9,Kayak
+2025,08-Jun,Float Carr,97,13:46:51,2,0.6,Kayak
+2025,08-Jun,Float Carr,97,13:47:12,2,0.3,Kayak
+2025,08-Jun,Float Carr,97,13:47:32,2,0.3,Kayak
+2025,08-Jun,Float Carr,97,13:47:52,2,0.6,Kayak
+2025,08-Jun,Float Carr,97,13:48:12,2,0.9,Kayak
+2025,08-Jun,Float Carr,97,13:48:32,2,0.3,Kayak
+2025,08-Jun,Float Carr,97,13:48:51,1,4.6,Kayak
+2025,08-Jun,Float Carr,97,13:49:11,3,3,Kayak
+2025,08-Jun,Float Carr,97,13:49:32,3,4.6,Kayak
+2025,13-Jun,Float Carr,98,09:30:01,1,23.6,Dive boat
+2025,13-Jun,Float Carr,98,09:30:14,2,25.2,Dive boat
+2025,13-Jun,Float Carr,98,09:30:25,2,24.7,Dive boat
+2025,13-Jun,Float Carr,99,11:21:55,0,19.1,Fishing boat
+2025,15-Jun,Float Carr,100,11:38:08,2,10.5,Dive boat
+2025,15-Jun,Float Carr,100,11:39:40,2,15.8,Dive boat
+2025,15-Jun,Float Carr,100,11:40:36,1,22.6,Dive boat
+2025,15-Jun,Float Carr,100,11:42:30,2,27.3,Dive boat
+2025,15-Jun,Float Carr,100,11:42:40,2,26.8,Dive boat
+2025,15-Jun,Float Carr,101,11:47:06,0,56.7,Dive boat
+2025,15-Jun,Float Carr,101,11:48:37,1,22.8,Dive boat
+2025,15-Jun,Float Carr,101,11:49:29,1,25.5,Dive boat
+2025,15-Jun,Float Carr,101,11:49:40,3,14.8,Dive boat
+2025,15-Jun,Crooked Carr,102,13:03:14,2,14.7,Dive boat
+2025,20-Jun,Crooked Carr,103,10:55:45,2,7,Kayak
+2025,20-Jun,Crooked Carr,103,10:56:44,2,6.8,Kayak
+2025,20-Jun,Crooked Carr,103,10:57:26,2,10,Kayak
+2025,20-Jun,Crooked Carr,103,10:57:44,2,8.5,Kayak
+2025,20-Jun,Crooked Carr,103,10:58:05,2,6.9,Kayak
+2025,20-Jun,Crooked Carr,103,10:58:24,2,8.4,Kayak
+2025,20-Jun,Crooked Carr,103,10:59:16,2,8,Kayak
+2025,20-Jun,Float Carr,104,11:18:55,1,21.9,fishing rib
+2025,20-Jun,Float Carr,104,11:19:16,1,23.6,fishing rib
+2025,20-Jun,Float Carr,104,11:19:30,2,24.3,fishing rib
+2025,20-Jun,Float Carr,104,11:19:44,3,25.6,fishing rib
+2025,20-Jun,Float Carr,105,11:54:23,1,8.2,Kayak
+2025,20-Jun,Float Carr,105,11:54:39,2,9.3,Kayak
+2025,20-Jun,Float Carr,105,11:55:03,3,11.2,Kayak
+2025,20-Jun,Float Carr,105,11:55:17,3,12.6,Kayak
+2025,20-Jun,Float Carr,106,12:45:21,3,21,Rib
+2025,20-Jun,Float Carr,106,12:45:25,3,24.6,Rib
+2025,20-Jun,Float Carr,106,12:45:33,2,9,Rib
+2025,20-Jun,Float Carr,107,12:51:39,2,21.3,Rib
+2025,20-Jun,Float Carr,107,12:51:50,3,9.2,Rib
+2025,20-Jun,Float Carr,107,12:51:58,2,24,Rib
+2025,20-Jun,Float Carr,107,12:52:05,3,18,Rib
+2025,20-Jun,Float Carr,108,13:10:15,1,22.1,Fishing boat
+2025,20-Jun,Float Carr,108,13:10:43,2,26.1,Fishing boat
+2025,20-Jun,Float Carr,108,13:10:51,1,27.2,Fishing boat
+2025,21-Jun,Float Carr,109,13:11:15,1,32.2,Dive boat
+2025,21-Jun,Float Carr,109,13:11:38,2,21.5,Dive boat
+2025,21-Jun,Float Carr,109,13:11:44,2,24.9,Dive boat
+2025,21-Jun,Float Carr,110,13:37:25,1,20.1,Dive boat
+2025,21-Jun,Float Carr,110,13:37:43,3,25.6,Dive boat
+2025,21-Jun,Float Carr,110,13:37:50,3,20.9,Dive boat
+2025,21-Jun,Float Carr,110,13:37:54,2,20.2,Dive boat
+2025,21-Jun,Float Carr,111,14:31:44,1,21,Dive boat
+2025,21-Jun,Float Carr,111,14:31:50,2,24.7,Dive boat
+2025,22-Jun,Crooked Carr,112,11:39:45,0,65.2,Dive boat
+2025,22-Jun,Crooked Carr,112,11:39:59,0,63.3,Dive boat
+2025,22-Jun,Crooked Carr,112,11:40:10,0,53.7,Dive boat
+2025,26-Jun,Crooked Carr,113,10:36:50,0,59.8,Fishing boat
+2025,26-Jun,Crooked Carr,113,10:37:15,0,28.5,Fishing boat
+2025,26-Jun,Crooked Carr,113,10:37:32,0,32.6,Fishing boat
+2025,26-Jun,Crooked Carr,113,10:38:45,0,37.7,Fishing boat
+2025,26-Jun,Crooked Carr,113,10:40:23,0,47,Fishing boat
+2025,26-Jun,Crooked Carr,113,10:41:34,0,44.7,Fishing boat
+2025,26-Jun,Crooked Carr,114,10:46:53,0,33.7,Fishing boat
+2025,26-Jun,Crooked Carr,115,11:14:57,0,62.7,Dive boat
+2025,26-Jun,Crooked Carr,115,11:15:37,0,72.9,Dive boat
+2025,26-Jun,Crooked Carr,115,11:15:53,0,65.2,Dive boat
+2025,26-Jun,Crooked Carr,115,11:16:11,0,64.5,Dive boat
+2025,26-Jun,Crooked Carr,116,11:58:21,0,62.4,Fishing boat
+2025,26-Jun,Crooked Carr,116,11:58:30,0,67,Fishing boat
+2025,26-Jun,Crooked Carr,116,11:58:38,0,66.2,Fishing boat
+2025,29-Jun,Float Carr,117,12:09:20,0,20.7,Dive boat
+2025,29-Jun,Float Carr,117,12:09:53,0,21.5,Dive boat
+2025,29-Jun,Float Carr,117,12:10:06,0,17.2,Dive boat
+2025,29-Jun,Float Carr,117,12:10:45,0,18.8,Dive boat
+2025,29-Jun,Float Carr,118,12:44:06,1,14.1,Dive boat
+2025,29-Jun,Float Carr,118,12:44:27,1,16.1,Dive boat
+2025,29-Jun,Float Carr,118,12:44:48,1,12.3,Dive boat
+2025,29-Jun,Float Carr,118,12:45:55,0,25.4,Dive boat
+2025,29-Jun,Float Carr,119,12:49:45,2,6.1,Kayak
+2025,29-Jun,Float Carr,119,12:50:03,2,3.7,Kayak
+2025,29-Jun,Float Carr,119,12:50:16,2,4.8,Kayak
+2025,29-Jun,Float Carr,119,12:50:31,2,11.1,Kayak
+2025,29-Jun,Float Carr,119,12:50:36,2,11.6,Kayak
+2025,29-Jun,Float Carr,119,12:50:41,3,10.3,Kayak
+2025,29-Jun,Float Carr,119,12:50:53,3,3.7,Dive boat
+2025,29-Jun,Float Carr,119,12:51:26,4,0.8,Dive boat
+2025,29-Jun,Float Carr,119,12:51:59,4,3.2,Dive boat
+2025,29-Jun,Float Carr,119,12:52:17,4,2.9,Dive boat
+2025,29-Jun,Float Carr,119,12:54:07,2,21.4,Dive boat
+2025,29-Jun,Float Carr,120,13:22:53,0,23.2,Dive boat
+2025,29-Jun,Float Carr,120,13:23:02,0,27.5,Dive boat
+2025,29-Jun,Float Carr,120,13:23:12,0,23.6,Dive boat
+2025,29-Jun,Float Carr,120,13:23:22,0,19.6,Dive boat
+2025,29-Jun,Float Carr,120,13:23:34,0,23.8,Dive boat
+2025,29-Jun,Float Carr,120,13:23:44,0,25,Dive boat
+2025,29-Jun,Float Carr,120,13:24:03,0,26.1,Dive boat
+2025,29-Jun,Float Carr,121,13:44:34,1,12.3,Dive boat
+2025,29-Jun,Float Carr,122,13:48:07,1,9.2,Dive boat
+2025,29-Jun,Float Carr,122,13:48:41,0,10.3,Dive boat
+2025,29-Jun,Float Carr,122,13:49:00,0,20.9,Dive boat
+2025,29-Jun,Float Carr,122,13:50:20,0,23.2,Dive boat
+2025,29-Jun,Float Carr,122,13:50:41,1,11.2,Dive boat
+2025,29-Jun,Float Carr,122,13:51:37,1,6.1,Dive boat
+2025,29-Jun,Float Carr,122,13:52:57,2,4.6,Dive boat
+2025,29-Jun,Float Carr,122,13:53:38,2,20.5,Dive boat
+2025,29-Jun,Float Carr,123,13:58:33,1,12.2,Dive boat
+2025,29-Jun,Float Carr,123,14:01:04,0,23.5,Dive boat
+2025,29-Jun,Float Carr,123,14:01:15,3,9.9,Dive boat
+2025,29-Jun,Float Carr,123,14:01:30,1,16.9,Dive boat
+2025,29-Jun,Float Carr,124,14:04:17,2,9.6,Dive boat
+2025,29-Jun,Float Carr,124,14:04:25,3,13.5,Dive boat
+2025,29-Jun,Float Carr,124,14:04:31,1,22.6,Dive boat
+2025,29-Jun,Float Carr,124,14:04:37,1,21.8,Dive boat
+2025,29-Jun,Float Carr,124,14:04:58,0,28.2,Dive boat
+2025,29-Jun,Float Carr,125,14:38:56,1,10.8,Rib
+2025,29-Jun,Float Carr,125,14:39:18,2,4.9,Rib
+2025,29-Jun,Float Carr,125,14:40:06,3,6.1,Rib
+2025,29-Jun,Float Carr,125,14:40:14,3,16.9,Rib
+2025,29-Jun,Float Carr,125,14:40:57,3,4.6,Rib
+2025,29-Jun,Float Carr,125,14:42:06,4,3,Rib
+2025,29-Jun,Float Carr,126,14:46:45,3,16.2,Rib
+2025,29-Jun,Float Carr,126,14:46:54,3,22.1,Rib
+2025,29-Jun,Float Carr,126,14:47:29,3,24.2,Rib
+2025,29-Jun,Float Carr,126,14:47:39,3,17.6,Rib
+2025,29-Jun,Float Carr,127,15:50:26,4,0.6,motorboat
+2025,29-Jun,Float Carr,127,15:53:55,4,3.7,motorboat
+2025,29-Jun,Float Carr,127,15:55:02,3,21.3,Rib
+2025,29-Jun,Float Carr,128,16:02:03,2,17.3,Rib
+2025,29-Jun,Float Carr,128,16:02:08,2,21.7,Rib
+2025,29-Jun,Float Carr,129,16:07:58,3,11.9,motorboat
+2025,29-Jun,Float Carr,129,16:08:07,3,4.6,motorboat
+2025,29-Jun,Float Carr,130,16:16:44,1,8.7,fishing rib
+2025,29-Jun,Float Carr,130,16:16:49,1,4.6,fishing rib
+2025,29-Jun,Float Carr,131,16:25:52,0,20.1,motorboat
+2025,29-Jun,Float Carr,131,16:26:01,0,17.6,motorboat
+2025,29-Jun,Float Carr,131,16:26:13,1,17.6,motorboat
+2025,29-Jun,Float Carr,131,16:26:28,0,24.4,motorboat
+2025,30-Jun,Float Carr,132,12:34:38,0,61,Dive boat
+2025,04-Jul,Crooked Carr,133,11:11:41,2,4.6,Fishing boat
+2025,04-Jul,Crooked Carr,133,11:11:54,2,10.3,Fishing boat
+2025,04-Jul,Crooked Carr,133,11:12:04,2,9.7,Fishing boat
+2025,04-Jul,Crooked Carr,133,11:12:16,3,9.5,Fishing boat
+2025,04-Jul,Crooked Carr,133,11:12:46,3,7.6,Fishing boat
+2025,04-Jul,Crooked Carr,133,11:13:47,2,12.2,Fishing boat
+2025,06-Jul,Crooked Carr,134,11:42:50,2,6.5,Rib
+2025,06-Jul,Crooked Carr,134,11:43:01,2,8.7,Rib
+2025,06-Jul,Crooked Carr,134,11:43:12,2,8.2,Rib
+2025,06-Jul,Crooked Carr,134,11:43:22,1,7.6,Rib
+2025,06-Jul,Crooked Carr,134,11:43:49,0,6.9,Rib
+2025,06-Jul,Crooked Carr,135,11:46:25,1,15.9,Rib
+2025,06-Jul,Crooked Carr,135,11:46:37,0,10.8,Rib
+2025,06-Jul,Crooked Carr,135,11:46:44,0,7.5,Rib
+2025,06-Jul,Crooked Carr,135,11:47:03,0,8.2,Rib
+2025,06-Jul,Float Carr,136,14:33:35,0,15.2,Rib
+2025,06-Jul,Float Carr,137,15:31:26,1,15.1,Rib
+2025,06-Jul,Float Carr,137,15:31:31,1,27.2,Rib
+2025,06-Jul,Float Carr,137,15:31:43,0,22.3,Rib
+2025,06-Jul,Float Carr,137,15:32:23,0,18.3,Rib
+2025,06-Jul,Float Carr,138,15:43:13,3,8.1,Rib
+2025,06-Jul,Float Carr,138,15:43:19,3,23.8,Rib
